@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Terms & Conditions — SPACE</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23021688'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='-apple-system,sans-serif' font-weight='800' font-size='14' fill='white'>S</text></svg>"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+body { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; background: #f6f4f0; color: #1a1a2e; min-height: 100dvh; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+:root {
+  --navy: #021688; --navy-d: #000d5a; --nl: #eef0fc;
+  --orange: #ff7200; --ink: #1a1a2e; --muted: #4a4a60; --pale: #8a8aa0;
+  --rule: #e8e8f0; --warm: #f6f4f0; --card: #fff;
+  --font: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --r: 10px;
+}
+a { color: inherit; text-decoration: none; }
+.ms { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; user-select: none; }
+
+/* ── HEADER ── */
+header {
+  position: sticky; top: 0; z-index: 200;
+  height: 56px; background: var(--navy);
+  display: flex; align-items: center;
+  padding: 0 24px; gap: 16px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.logo { font-size: 1.05rem; font-weight: 800; color: #fff; letter-spacing: .06em; }
+.hdr-nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
+.hdr-nav a { font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.7); transition: color .18s; }
+.hdr-nav a:hover, .hdr-nav a.active { color: #fff; }
+.hdr-back {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 7px 13px; border-radius: 7px;
+  border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.06);
+  font-size: .68rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: rgba(255,255,255,.85);
+  cursor: pointer; transition: all .18s;
+}
+.hdr-back:hover { border-color: rgba(255,255,255,.3); background: rgba(255,255,255,.12); color: #fff; }
+.hdr-back .ms { font-size: 13px; }
+.hmenu { display: none; }
+@media (max-width: 720px) { .hdr-nav { display: none; } .hmenu { display: inline-flex; background: rgba(255,255,255,.08); border: none; color: #fff; padding: 8px; border-radius: 6px; cursor: pointer; margin-left: auto; } }
+
+/* ── PAGE HERO ── */
+.hero {
+  background: linear-gradient(135deg, #f6f4f0 0%, #ece8dd 100%);
+  padding: 44px 24px 36px;
+  border-bottom: 1px solid var(--rule);
+}
+.hero-inner { max-width: 1120px; margin: 0 auto; }
+.hero-eyebrow {
+  font-size: .68rem; font-weight: 800; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--orange); margin-bottom: 10px;
+  display: flex; align-items: center; gap: 8px;
+}
+.hero-eyebrow::before { content: ''; width: 18px; height: 1.5px; background: var(--orange); }
+.hero-h1 {
+  font-size: clamp(1.75rem, 4vw, 2.4rem); font-weight: 800; color: var(--navy);
+  letter-spacing: -.02em; line-height: 1.1; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.hero-lead {
+  font-size: .95rem; color: var(--muted); line-height: 1.7;
+  max-width: 640px; margin-bottom: 14px;
+}
+.hero-meta {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: .72rem; color: var(--muted);
+  background: rgba(2,22,136,.06); border: 1px solid #d0d6f0;
+  padding: 6px 12px; border-radius: 999px;
+}
+.hero-meta .ms { font-size: 14px; color: var(--navy); }
+.hero-meta strong { color: var(--navy); font-weight: 800; }
+
+/* ── LAYOUT ── */
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding: 44px 24px 80px;
+  display: grid; grid-template-columns: 1fr;
+  gap: 32px;
+}
+@media (min-width: 900px) {
+  .wrap { grid-template-columns: 240px 1fr; gap: 48px; padding: 52px 32px 80px; }
+}
+@media (min-width: 1120px) {
+  .wrap { grid-template-columns: 260px 1fr; gap: 64px; padding: 60px 40px 100px; }
+}
+
+/* ── TABLE OF CONTENTS ── */
+.toc-col { display: none; }
+@media (min-width: 900px) { .toc-col { display: block; } }
+.toc {
+  position: sticky; top: 80px;
+  background: var(--card); border: 1px solid var(--rule);
+  border-radius: var(--r); padding: 18px 16px;
+}
+.toc-title {
+  font-size: .58rem; font-weight: 800; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--pale);
+  margin-bottom: 12px; padding-left: 6px;
+}
+.toc-list { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+.toc-list a {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 8px; border-radius: 6px;
+  font-size: .78rem; font-weight: 500; color: var(--muted);
+  transition: all .18s; line-height: 1.3;
+}
+.toc-list a:hover { background: #f6f4f0; color: var(--navy); }
+.toc-list a.active {
+  background: var(--nl); color: var(--navy); font-weight: 700;
+}
+.toc-num {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: .62rem; font-weight: 700; color: var(--pale);
+  min-width: 22px;
+}
+.toc-list a.active .toc-num { color: var(--navy); }
+
+/* Mobile jump-to (dropdown) */
+.mob-toc {
+  display: block; background: var(--card); border: 1px solid var(--rule);
+  border-radius: var(--r); overflow: hidden; margin-bottom: 24px;
+}
+@media (min-width: 900px) { .mob-toc { display: none; } }
+.mob-toc-head {
+  padding: 12px 14px; display: flex; align-items: center; gap: 8px;
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.mob-toc-head .ms { font-size: 18px; color: var(--navy); }
+.mob-toc-lbl { font-size: .78rem; font-weight: 700; color: var(--ink); flex: 1; }
+.mob-toc-chev { color: var(--pale); transition: transform .2s; }
+.mob-toc.open .mob-toc-chev { transform: rotate(180deg); }
+.mob-toc-list {
+  display: none; border-top: 1px solid var(--rule); padding: 6px;
+  flex-direction: column; gap: 2px;
+  max-height: 300px; overflow-y: auto;
+}
+.mob-toc.open .mob-toc-list { display: flex; }
+.mob-toc-list a {
+  padding: 10px 12px; border-radius: 6px;
+  font-size: .8rem; font-weight: 500; color: var(--muted);
+  display: flex; align-items: center; gap: 10px;
+}
+.mob-toc-list a:hover { background: #f6f4f0; color: var(--navy); }
+
+/* ── CONTENT ── */
+.content { max-width: 720px; }
+.section { margin-bottom: 48px; scroll-margin-top: 72px; }
+.section:last-child { margin-bottom: 0; }
+.section-head { margin-bottom: 16px; }
+.section-num {
+  display: inline-block;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: .62rem; font-weight: 700;
+  color: var(--orange); letter-spacing: .12em;
+  margin-bottom: 6px;
+}
+.section h2 {
+  font-size: 1.35rem; font-weight: 800; color: var(--navy);
+  letter-spacing: -.01em; line-height: 1.2;
+  padding-bottom: 12px; border-bottom: 2px solid var(--rule);
+}
+.section h3 {
+  font-size: 1rem; font-weight: 800; color: var(--ink);
+  letter-spacing: -.005em; margin: 22px 0 10px;
+}
+.section p {
+  font-size: .92rem; line-height: 1.75; color: var(--muted);
+  margin-bottom: 14px;
+}
+.section p strong { color: var(--ink); font-weight: 700; }
+.section ul, .section ol {
+  font-size: .92rem; line-height: 1.75; color: var(--muted);
+  padding-left: 24px; margin-bottom: 14px;
+}
+.section li { margin-bottom: 6px; padding-left: 4px; }
+.section li strong { color: var(--ink); font-weight: 700; }
+.section a[href] { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.section a[href]:hover { color: var(--orange); }
+
+/* Note callout */
+.note {
+  background: #fff8e6; border: 1px solid #fcd34d;
+  border-radius: var(--r); padding: 14px 16px;
+  display: flex; gap: 10px; align-items: flex-start;
+  margin: 16px 0;
+}
+.note .ms { font-size: 16px; color: #d97706; flex-shrink: 0; margin-top: 2px; }
+.note p { font-size: .84rem; color: #92400e; line-height: 1.6; margin: 0; }
+.note p strong { color: #78350f; }
+
+.info-callout {
+  background: var(--nl); border: 1px solid #c7d2f6;
+  border-radius: var(--r); padding: 14px 16px;
+  display: flex; gap: 10px; align-items: flex-start;
+  margin: 16px 0;
+}
+.info-callout .ms { font-size: 16px; color: var(--navy); flex-shrink: 0; margin-top: 2px; }
+.info-callout p { font-size: .84rem; color: var(--navy); line-height: 1.6; margin: 0; }
+
+/* Contact card */
+.contact-card {
+  background: var(--card); border: 1px solid var(--rule);
+  border-radius: var(--r); padding: 22px; margin-top: 32px;
+}
+.contact-card-head {
+  font-size: .62rem; font-weight: 800; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--navy); margin-bottom: 12px;
+}
+.contact-grid {
+  display: grid; grid-template-columns: 1fr; gap: 14px;
+}
+@media (min-width: 520px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+.contact-item { display: flex; gap: 10px; align-items: flex-start; }
+.contact-ico {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--nl); display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.contact-ico .ms { font-size: 15px; color: var(--navy); }
+.contact-body { flex: 1; min-width: 0; }
+.contact-label {
+  font-size: .58rem; font-weight: 800; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--pale); margin-bottom: 2px;
+}
+.contact-value { font-size: .84rem; font-weight: 600; color: var(--ink); word-break: break-word; }
+.contact-value a { color: var(--navy); }
+
+/* Back to top */
+.back-top {
+  position: fixed; bottom: 24px; right: 24px; z-index: 100;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--navy); color: #fff; border: none;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; box-shadow: 0 6px 20px rgba(2,22,136,.25);
+  opacity: 0; transform: translateY(10px); transition: all .25s;
+  pointer-events: none;
+}
+.back-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.back-top:hover { background: var(--navy-d); }
+
+/* Footer */
+footer {
+  background: var(--navy); color: rgba(255,255,255,.65);
+  padding: 32px 24px; text-align: center;
+  font-size: .74rem; font-weight: 500;
+}
+footer a { color: #fff; font-weight: 700; margin: 0 8px; }
+
+/* Responsive */
+@media (max-width: 480px) {
+  header { padding: 0 16px; }
+  .hero { padding: 32px 16px 28px; }
+  .wrap { padding: 32px 16px 60px; }
+  .section h2 { font-size: 1.2rem; }
+  .section p, .section ul, .section ol { font-size: .88rem; }
+  .back-top { bottom: 16px; right: 16px; width: 40px; height: 40px; }
+}
+
+::selection { background: rgba(2,22,136,.15); color: var(--ink); }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="space-homepage.html" class="logo">SPACE</a>
+  <nav class="hdr-nav">
+    <a href="space-homepage.html">Home</a>
+    <a href="space-about.html">About</a>
+    <a href="#" class="active">Terms</a>
+    <a href="#">Privacy</a>
+  </nav>
+  <button class="hmenu"><span class="material-symbols-outlined ms">menu</span></button>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Legal</div>
+    <h1 class="hero-h1">Terms &amp; Conditions</h1>
+    <p class="hero-lead">Please read these terms carefully. By accessing or using the SPACE website and services, you agree to be bound by the terms set out below.</p>
+    <div class="hero-meta">
+      <span class="material-symbols-outlined ms">calendar_today</span>
+      Last updated: <strong>1 June 2026</strong>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="wrap">
+
+  <!-- ── TABLE OF CONTENTS (desktop) ── -->
+  <aside class="toc-col">
+    <nav class="toc" id="toc">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li><a href="#s1" data-target="s1"><span class="toc-num">01</span> Introduction</a></li>
+        <li><a href="#s2" data-target="s2"><span class="toc-num">02</span> Definitions</a></li>
+        <li><a href="#s3" data-target="s3"><span class="toc-num">03</span> Eligibility &amp; Accounts</a></li>
+        <li><a href="#s4" data-target="s4"><span class="toc-num">04</span> Products &amp; Orders</a></li>
+        <li><a href="#s5" data-target="s5"><span class="toc-num">05</span> Pricing &amp; Payment</a></li>
+        <li><a href="#s6" data-target="s6"><span class="toc-num">06</span> Shipping &amp; Delivery</a></li>
+        <li><a href="#s7" data-target="s7"><span class="toc-num">07</span> Returns &amp; Refunds</a></li>
+        <li><a href="#s8" data-target="s8"><span class="toc-num">08</span> Warranty</a></li>
+        <li><a href="#s9" data-target="s9"><span class="toc-num">09</span> B2B &amp; D2F Orders</a></li>
+        <li><a href="#s10" data-target="s10"><span class="toc-num">10</span> Intellectual Property</a></li>
+        <li><a href="#s11" data-target="s11"><span class="toc-num">11</span> User Conduct</a></li>
+        <li><a href="#s12" data-target="s12"><span class="toc-num">12</span> Liability</a></li>
+        <li><a href="#s13" data-target="s13"><span class="toc-num">13</span> Governing Law</a></li>
+        <li><a href="#s14" data-target="s14"><span class="toc-num">14</span> Amendments</a></li>
+        <li><a href="#s15" data-target="s15"><span class="toc-num">15</span> Contact Us</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- ── CONTENT ── -->
+  <main class="content">
+
+    <!-- Mobile TOC dropdown -->
+    <div class="mob-toc" id="mob-toc">
+      <div class="mob-toc-head" onclick="document.getElementById('mob-toc').classList.toggle('open')">
+        <span class="material-symbols-outlined ms">list</span>
+        <span class="mob-toc-lbl">Jump to section</span>
+        <span class="material-symbols-outlined ms mob-toc-chev">expand_more</span>
+      </div>
+      <div class="mob-toc-list">
+        <a href="#s1"><span class="toc-num">01</span> Introduction</a>
+        <a href="#s2"><span class="toc-num">02</span> Definitions</a>
+        <a href="#s3"><span class="toc-num">03</span> Eligibility &amp; Accounts</a>
+        <a href="#s4"><span class="toc-num">04</span> Products &amp; Orders</a>
+        <a href="#s5"><span class="toc-num">05</span> Pricing &amp; Payment</a>
+        <a href="#s6"><span class="toc-num">06</span> Shipping &amp; Delivery</a>
+        <a href="#s7"><span class="toc-num">07</span> Returns &amp; Refunds</a>
+        <a href="#s8"><span class="toc-num">08</span> Warranty</a>
+        <a href="#s9"><span class="toc-num">09</span> B2B &amp; D2F Orders</a>
+        <a href="#s10"><span class="toc-num">10</span> Intellectual Property</a>
+        <a href="#s11"><span class="toc-num">11</span> User Conduct</a>
+        <a href="#s12"><span class="toc-num">12</span> Liability</a>
+        <a href="#s13"><span class="toc-num">13</span> Governing Law</a>
+        <a href="#s14"><span class="toc-num">14</span> Amendments</a>
+        <a href="#s15"><span class="toc-num">15</span> Contact Us</a>
+      </div>
+    </div>
+
+    <!-- ── SECTIONS ── -->
+
+    <section class="section" id="s1">
+      <div class="section-head">
+        <div class="section-num">SECTION 01</div>
+        <h2>Introduction</h2>
+      </div>
+      <p>Welcome to <strong>SPACE</strong> (operated by <strong>Space Global Trading LLC</strong>, hereinafter referred to as "SPACE", "we", "us" or "our"). SPACE is a UAE-based retailer and distributor of premium technology accessories, serving customers across the Gulf and wider Middle East region.</p>
+      <p>These Terms &amp; Conditions ("Terms") govern your use of the SPACE website, mobile applications, and any related services (collectively, the "Platform"), as well as any purchase of goods or services from us. By accessing the Platform or placing an order, you confirm that you have read, understood, and agreed to be bound by these Terms.</p>
+      <p>If you do not agree with any part of these Terms, you should not use the Platform or place an order.</p>
+    </section>
+
+    <section class="section" id="s2">
+      <div class="section-head">
+        <div class="section-num">SECTION 02</div>
+        <h2>Definitions</h2>
+      </div>
+      <p>For the purposes of these Terms:</p>
+      <ul>
+        <li><strong>"Customer"</strong> means any person or entity that accesses the Platform or purchases a Product from us.</li>
+        <li><strong>"B2C"</strong> means a retail transaction between SPACE and an individual consumer.</li>
+        <li><strong>"B2B"</strong> means a wholesale or distribution transaction between SPACE and a business entity.</li>
+        <li><strong>"D2F" (Direct-to-Factory)</strong> means a B2B ordering workflow in which the customer submits an order that is forwarded to the factory for quotation, with pricing and payment confirmed manually after stock availability is verified.</li>
+        <li><strong>"Product"</strong> means any item offered for sale on the Platform.</li>
+        <li><strong>"Order"</strong> means the customer's request to purchase a Product.</li>
+        <li><strong>"Working Day"</strong> means any day other than a Saturday, Sunday, or public holiday in the United Arab Emirates.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s3">
+      <div class="section-head">
+        <div class="section-num">SECTION 03</div>
+        <h2>Eligibility &amp; Accounts</h2>
+      </div>
+      <h3>Age &amp; Capacity</h3>
+      <p>You must be at least 18 years of age and legally capable of entering into a binding contract in your jurisdiction to use the Platform or place an order.</p>
+      <h3>Account Registration</h3>
+      <p>You may browse and purchase from the Platform as a guest or by creating a SPACE account. If you register for an account, you agree to:</p>
+      <ul>
+        <li>Provide accurate, current, and complete information during registration.</li>
+        <li>Keep your account credentials confidential and not share them with any third party.</li>
+        <li>Notify us immediately of any unauthorised use of your account.</li>
+        <li>Be responsible for all activity that occurs under your account.</li>
+      </ul>
+      <p>SPACE reserves the right to suspend or terminate any account that we believe has been used in breach of these Terms or applicable law.</p>
+    </section>
+
+    <section class="section" id="s4">
+      <div class="section-head">
+        <div class="section-num">SECTION 04</div>
+        <h2>Products &amp; Orders</h2>
+      </div>
+      <p>All Products displayed on the Platform are subject to availability. SPACE reserves the right to modify, discontinue, or restrict the sale of any Product at any time without prior notice.</p>
+      <h3>Order Acceptance</h3>
+      <p>Placing an Order constitutes an offer to purchase, which SPACE may accept or decline at its sole discretion. An Order is only considered accepted when we send you a confirmation email or notification. SPACE may refuse or cancel an Order if:</p>
+      <ul>
+        <li>The Product is out of stock or unavailable;</li>
+        <li>There is an error in the Product description or price;</li>
+        <li>We suspect fraudulent or unauthorised activity;</li>
+        <li>You have failed to meet the eligibility criteria set out in these Terms.</li>
+      </ul>
+      <h3>Product Information</h3>
+      <p>We take reasonable care to ensure that Product descriptions, images, and specifications are accurate. However, minor variations in colour, packaging, or included accessories may occur and shall not constitute grounds for a claim.</p>
+    </section>
+
+    <section class="section" id="s5">
+      <div class="section-head">
+        <div class="section-num">SECTION 05</div>
+        <h2>Pricing &amp; Payment</h2>
+      </div>
+      <p>All prices displayed on the Platform are in <strong>UAE Dirhams (AED)</strong> unless otherwise stated, and are inclusive of the applicable 5% Value Added Tax (VAT).</p>
+      <h3>Accepted Payment Methods</h3>
+      <ul>
+        <li>Credit and debit cards (Visa, Mastercard, American Express);</li>
+        <li>Apple Pay;</li>
+        <li>Google Pay;</li>
+        <li>For B2B customers: Credit Payment (subject to approved credit limit) and Wire Transfer.</li>
+      </ul>
+      <h3>Currency &amp; Pricing Changes</h3>
+      <p>SPACE reserves the right to change the price of any Product at any time. Once an Order has been accepted, the price agreed at that time shall apply to that Order.</p>
+      <div class="note">
+        <span class="material-symbols-outlined ms">warning</span>
+        <p><strong>Pricing errors:</strong> Despite our best efforts, some Products on the Platform may occasionally be mispriced. If we discover an error in the price of Products you have ordered, we will contact you to give you the option to reconfirm the Order at the correct price or cancel it.</p>
+      </div>
+    </section>
+
+    <section class="section" id="s6">
+      <div class="section-head">
+        <div class="section-num">SECTION 06</div>
+        <h2>Shipping &amp; Delivery</h2>
+      </div>
+      <p>SPACE currently delivers to the following countries: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the United Arab Emirates.</p>
+      <h3>Delivery Times</h3>
+      <ul>
+        <li><strong>Standard Delivery:</strong> 1–3 Working Days from the date of Order confirmation.</li>
+        <li><strong>B2B / Wholesale Orders:</strong> Delivery timeframes are agreed on a per-Order basis.</li>
+      </ul>
+      <p>All delivery timeframes are estimates. SPACE shall not be liable for delays caused by circumstances outside of our reasonable control, including but not limited to courier delays, customs clearance, adverse weather, or acts of government.</p>
+      <h3>Risk &amp; Ownership</h3>
+      <p>Risk in the Product shall pass to the Customer upon delivery. Ownership remains with SPACE until full payment has been received.</p>
+    </section>
+
+    <section class="section" id="s7">
+      <div class="section-head">
+        <div class="section-num">SECTION 07</div>
+        <h2>Returns &amp; Refunds</h2>
+      </div>
+      <p>SPACE offers a <strong>14-day return window</strong> from the date of delivery for eligible Products, subject to the following conditions:</p>
+      <ul>
+        <li>The Product must be unused, undamaged, and in its original packaging with all accessories, manuals, and free gifts included;</li>
+        <li>A valid proof of purchase must be provided;</li>
+        <li>The Product must not fall within an excluded category (see below).</li>
+      </ul>
+      <h3>Non-Returnable Items</h3>
+      <p>The following items are not eligible for return:</p>
+      <ul>
+        <li>Products that have been opened, used, or where the seal has been broken;</li>
+        <li>Screen protectors and adhesive-based accessories once removed from packaging;</li>
+        <li>Custom, personalised, or made-to-order items;</li>
+        <li>Products purchased under a "Final Sale" or clearance promotion.</li>
+      </ul>
+      <h3>Refund Processing</h3>
+      <p>Approved refunds will be processed to the original payment method within <strong>7–14 Working Days</strong> of the returned Product being received and inspected. Original delivery charges are non-refundable unless the return is due to a fault on our part.</p>
+    </section>
+
+    <section class="section" id="s8">
+      <div class="section-head">
+        <div class="section-num">SECTION 08</div>
+        <h2>Warranty</h2>
+      </div>
+      <p>All Products sold on the Platform carry the manufacturer's standard warranty, the duration and terms of which vary by brand and Product. Specific warranty details are stated on the individual Product page or in the accompanying documentation.</p>
+      <p>The warranty covers manufacturing defects only and does not cover:</p>
+      <ul>
+        <li>Damage resulting from misuse, negligence, accidents, or unauthorised modifications;</li>
+        <li>Normal wear and tear;</li>
+        <li>Damage caused by exposure to liquids, extreme temperatures, or foreign objects;</li>
+        <li>Products for which proof of purchase cannot be provided.</li>
+      </ul>
+      <p>For warranty claims, please contact our support team with your Order reference and a description of the issue.</p>
+    </section>
+
+    <section class="section" id="s9">
+      <div class="section-head">
+        <div class="section-num">SECTION 09</div>
+        <h2>B2B &amp; Direct-to-Factory (D2F) Orders</h2>
+      </div>
+      <p>SPACE offers dedicated B2B ordering channels for approved business customers, including standard wholesale and Direct-to-Factory (D2F) workflows.</p>
+      <h3>B2B Wholesale</h3>
+      <p>Wholesale pricing, credit terms, and minimum order quantities are agreed separately with each business customer. Payment terms may include Credit Payment (Net 30 or as agreed) subject to a pre-approved credit limit.</p>
+      <h3>D2F Orders</h3>
+      <div class="info-callout">
+        <span class="material-symbols-outlined ms">info</span>
+        <p>For D2F Orders, no payment is taken at the time of order submission. The Order is forwarded to the factory for review, and a formal quotation is prepared based on available stock and quantities. Pricing, delivery timeframes, and payment terms are then confirmed manually with the customer before proceeding.</p>
+      </div>
+      <p>D2F Orders are subject to a separate written agreement between SPACE and the customer, which shall prevail over these Terms in the event of any conflict.</p>
+    </section>
+
+    <section class="section" id="s10">
+      <div class="section-head">
+        <div class="section-num">SECTION 10</div>
+        <h2>Intellectual Property</h2>
+      </div>
+      <p>All content on the Platform, including but not limited to text, graphics, logos, images, product photography, and software, is the property of SPACE or its licensors and is protected by copyright, trademark, and other intellectual property laws of the United Arab Emirates and internationally.</p>
+      <p>You may not reproduce, distribute, modify, publicly display, or create derivative works of any content from the Platform without the prior written consent of SPACE.</p>
+      <p>Brand names, trademarks, and product marks displayed on the Platform (including but not limited to MOMAX, AmazingThing, and Tangem) are the property of their respective owners and are used with permission for the purposes of resale and distribution.</p>
+    </section>
+
+    <section class="section" id="s11">
+      <div class="section-head">
+        <div class="section-num">SECTION 11</div>
+        <h2>User Conduct</h2>
+      </div>
+      <p>You agree not to use the Platform for any purpose that is unlawful or prohibited by these Terms. In particular, you agree not to:</p>
+      <ul>
+        <li>Impersonate any person or misrepresent your affiliation with any entity;</li>
+        <li>Submit false, misleading, or fraudulent information;</li>
+        <li>Attempt to gain unauthorised access to any part of the Platform, other user accounts, or any connected systems;</li>
+        <li>Interfere with or disrupt the operation of the Platform, including introducing viruses or malicious code;</li>
+        <li>Use any automated means (bots, scrapers, or similar) to access or extract data from the Platform without our prior written consent;</li>
+        <li>Use the Platform to engage in any activity that violates applicable UAE law or the laws of your jurisdiction.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="s12">
+      <div class="section-head">
+        <div class="section-num">SECTION 12</div>
+        <h2>Limitation of Liability</h2>
+      </div>
+      <p>To the maximum extent permitted by law, SPACE shall not be liable for any indirect, incidental, consequential, special, or punitive damages arising out of or in connection with your use of the Platform or any Product purchased from us, including but not limited to loss of profits, loss of data, or business interruption.</p>
+      <p>SPACE's total liability to you for any claim arising out of these Terms or your use of the Platform shall not exceed the total amount you have paid to SPACE in the 12 months preceding the event giving rise to the claim.</p>
+      <p>Nothing in these Terms shall limit or exclude any liability that cannot be limited or excluded under applicable law.</p>
+    </section>
+
+    <section class="section" id="s13">
+      <div class="section-head">
+        <div class="section-num">SECTION 13</div>
+        <h2>Governing Law &amp; Jurisdiction</h2>
+      </div>
+      <p>These Terms and any dispute or claim arising out of or in connection with them (including non-contractual disputes) shall be governed by and construed in accordance with the laws of the <strong>United Arab Emirates</strong>, as applied in the Emirate of Dubai.</p>
+      <p>You agree that the courts of Dubai shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with these Terms.</p>
+    </section>
+
+    <section class="section" id="s14">
+      <div class="section-head">
+        <div class="section-num">SECTION 14</div>
+        <h2>Amendments to These Terms</h2>
+      </div>
+      <p>SPACE reserves the right to amend these Terms at any time. Any changes will be posted on this page with an updated "Last updated" date. Continued use of the Platform after any such changes constitutes acceptance of the amended Terms.</p>
+      <p>For material changes, we may notify you by email or through a prominent notice on the Platform.</p>
+    </section>
+
+    <section class="section" id="s15">
+      <div class="section-head">
+        <div class="section-num">SECTION 15</div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>If you have any questions about these Terms, need to raise a warranty claim, or wish to contact our team for any other reason, please reach out through any of the channels below.</p>
+
+      <div class="contact-card">
+        <div class="contact-card-head">Get in Touch</div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-ico"><span class="material-symbols-outlined ms">mail</span></div>
+            <div class="contact-body">
+              <div class="contact-label">Email</div>
+              <div class="contact-value"><a href="mailto:inquiry@space.ae">inquiry@space.ae</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-ico"><span class="material-symbols-outlined ms">call</span></div>
+            <div class="contact-body">
+              <div class="contact-label">Phone</div>
+              <div class="contact-value"><a href="tel:+97142775244">+971 4 277 5244</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-ico"><span class="material-symbols-outlined ms">location_on</span></div>
+            <div class="contact-body">
+              <div class="contact-label">Address</div>
+              <div class="contact-value">Dubai, United Arab Emirates</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-ico"><span class="material-symbols-outlined ms">schedule</span></div>
+            <div class="contact-body">
+              <div class="contact-label">Support Hours</div>
+              <div class="contact-value">Monday – Friday, 8:00 AM – 5:00 PM GST</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div>© 2026 Space Global Trading LLC · All rights reserved</div>
+  <div style="margin-top:8px">
+    <a href="#">Terms</a>·
+    <a href="#">Privacy</a>·
+    <a href="space-about.html">About</a>·
+    <a href="mailto:inquiry@space.ae">Contact</a>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <span class="material-symbols-outlined ms">arrow_upward</span>
+</button>
+
+<script>
+// ── Active TOC highlighting on scroll ──
+const sections = document.querySelectorAll('.section');
+const tocLinks = document.querySelectorAll('.toc-list a');
+const backTop = document.getElementById('backTop');
+
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      tocLinks.forEach(l => l.classList.toggle('active', l.dataset.target === e.target.id));
+    }
+  });
+}, { threshold: 0.2, rootMargin: '-80px 0px -40% 0px' });
+sections.forEach(s => obs.observe(s));
+
+// ── Back-to-top button ──
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('show', window.scrollY > 400);
+}, { passive: true });
+
+// ── Close mobile TOC on link click ──
+document.querySelectorAll('.mob-toc-list a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mob-toc').classList.remove('open'));
+});
+</script>
+
+</body>
+</html>
